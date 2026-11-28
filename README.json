@@ -203,7 +203,7 @@
                 "id": 441600120,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T21:58:56Z",
+                "last_commit": "2026-11-28T06:02:27Z",
                 "open_issues": 37,
                 "owner": "Livinglist",
                 "repo": "Hacki",
@@ -293,7 +293,7 @@
                 "id": 441600120,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-23T21:58:56Z",
+                "last_commit": "2026-11-28T06:02:27Z",
                 "open_issues": 37,
                 "owner": "Livinglist",
                 "repo": "Hacki",
@@ -503,7 +503,7 @@
                 "open_issues": 42,
                 "owner": "donnemartin",
                 "repo": "haxor-news",
-                "stars": 4091,
+                "stars": 4090,
                 "topics": [
                   "cli",
                   "client",
@@ -788,7 +788,7 @@
             "open_issues": 34,
             "owner": "minimaxir",
             "repo": "hacker-news-undocumented",
-            "stars": 3854,
+            "stars": 3858,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:11.353Z"
@@ -819,7 +819,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:21:27.215Z",
+    "last_updated": "2026-11-28T21:23:46.719Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resources and shiny things.",
@@ -831,7 +831,7 @@
       "open_issues": 7,
       "owner": "cheeaun",
       "repo": "awesome-hacker-news",
-      "stars": 1442,
+      "stars": 1443,
       "topics": [
         "awesome",
         "awesome-list",
