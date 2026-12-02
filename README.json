@@ -207,7 +207,7 @@
                 "open_issues": 37,
                 "owner": "Livinglist",
                 "repo": "Hacki",
-                "stars": 1644,
+                "stars": 1645,
                 "topics": [
                   "android",
                   "android-app",
@@ -297,7 +297,7 @@
                 "open_issues": 37,
                 "owner": "Livinglist",
                 "repo": "Hacki",
-                "stars": 1644,
+                "stars": 1645,
                 "topics": [
                   "android",
                   "android-app",
@@ -330,7 +330,7 @@
                 "open_issues": 45,
                 "owner": "Mosc",
                 "repo": "Glider",
-                "stars": 579,
+                "stars": 580,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:11.353Z"
@@ -410,7 +410,7 @@
                 "id": 1474027419,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-30T18:40:38Z",
+                "last_commit": "2026-12-01T10:36:32Z",
                 "open_issues": 0,
                 "owner": "ndom91",
                 "repo": "android-hn",
@@ -816,7 +816,7 @@
             "open_issues": 34,
             "owner": "minimaxir",
             "repo": "hacker-news-undocumented",
-            "stars": 3860,
+            "stars": 3862,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:11.353Z"
@@ -847,7 +847,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:15:22.878Z",
+    "last_updated": "2026-12-02T11:59:33.403Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resources and shiny things.",
@@ -859,7 +859,7 @@
       "open_issues": 8,
       "owner": "cheeaun",
       "repo": "awesome-hacker-news",
-      "stars": 1443,
+      "stars": 1444,
       "topics": [
         "awesome",
         "awesome-list",
